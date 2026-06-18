@@ -1,0 +1,406 @@
+Z-Anatomy Brain Objects (403 found)
+
+======================================================================
+  [   160f]   Posterior transverse collateral sulcus.l
+  [   160f]   Posterior transverse collateral sulcus.r
+  [     0f]  (External occipital crest).j
+  [     0f]  (Internal occipital crest).j
+  [     0f]  (Pyramidal lobe).j
+  [   384f]  Amygdaloid body.l
+  [   384f]  Amygdaloid body.r
+  [  1441f]  Angular gyrus.l
+  [  1441f]  Angular gyrus.r
+  [     0f]  Angular incisure.j
+  [     0f]  Anterior interventricular sulcus.j
+  [     0f]  Anterior median fissure of medulla oblongata.j
+  [   322f]  Anterior occipital sulcus*.l
+  [   322f]  Anterior occipital sulcus*.r
+  [  1544f]  Anterior papillary muscle of right ventricle
+  [  6520f]  Anterior quadrangular lobule.l
+  [  6520f]  Anterior quadrangular lobule.r
+  [    29f]  Anterior spinocerebellar tract
+  [    20f]  Anterior spinothalamic tract
+  [     0f]  Anterolateral sulcus of medulla oblongata.j
+  [   508f]  Aqueduct of midbrain
+  [    16f]  Articular capsule of acromioclavicular joint.l
+  [    16f]  Articular capsule of acromioclavicular joint.r
+  [   388f]  Articular capsule of elbow joint.l
+  [   388f]  Articular capsule of elbow joint.r
+  [   185f]  Articular capsule of glenohumeral joint.l
+  [   185f]  Articular capsule of glenohumeral joint.r
+  [   140f]  Articular capsule of hip joint.l
+  [   140f]  Articular capsule of hip joint.r
+  [    48f]  Articular capsule of interphalangeal joint of great toe.l
+  [    48f]  Articular capsule of interphalangeal joint of great toe.r
+  [   373f]  Articular capsule of knee joint.l
+  [   373f]  Articular capsule of knee joint.r
+  [   170f]  Articular capsule of radiocarpal joint.l
+  [   170f]  Articular capsule of radiocarpal joint.r
+  [    14f]  Articular capsule of sternoclavicular joint.l
+  [    14f]  Articular capsule of sternoclavicular joint.r
+  [    28f]  Articular capsule of superior tibiofibular joint.l
+  [    28f]  Articular capsule of superior tibiofibular joint.r
+  [   100f]  Articular capsule of temporomandibular joint.l
+  [   100f]  Articular capsule of temporomandibular joint.r
+  [   178f]  Articular capsules of distal interphalangeal joints of foot.l
+  [   178f]  Articular capsules of distal interphalangeal joints of foot.r
+  [   188f]  Articular capsules of distal interphalangeal joints.l
+  [   188f]  Articular capsules of distal interphalangeal joints.r
+  [   196f]  Articular capsules of metacarpophalangeal joints.l
+  [   196f]  Articular capsules of metacarpophalangeal joints.r
+  [   219f]  Articular capsules of metatarsophalangeal joints.l
+  [   219f]  Articular capsules of metatarsophalangeal joints.r
+  [   183f]  Articular capsules of proximal interphalangeal joints of foot.l
+  [   183f]  Articular capsules of proximal interphalangeal joints of foot.r
+  [   174f]  Articular capsules of proximal interphalangeal joints.l
+  [   174f]  Articular capsules of proximal interphalangeal joints.r
+  [     0f]  Basal forebrain.j
+  [     0f]  Basilar part of occipital bone.j
+  [     0f]  Basilar part of pons.j
+  [  1756f]  Basilar venous plexus
+  [     0f]  Brain.j
+  [     0f]  Brainstem.j
+  [     0f]  Calcaneal sulcus.i
+  [     0f]  Calcaneal sulcus.j
+  [   779f]  Calcarine sulcus.l
+  [   779f]  Calcarine sulcus.r
+  [     0f]  Carotid sulcus.j
+  [     0f]  Caudate lobe.j
+  [  2570f]  Caudate nucleus.l
+  [  2570f]  Caudate nucleus.r
+  [  1326f]  Central sulcus.l
+  [  1326f]  Central sulcus.r
+  [     0f]  Cerebellar fossa.j
+  [     0f]  Cerebellar peduncles.j
+  [     0f]  Cerebellum.j
+  [     0f]  Cerebral arterial circle.j
+  [     0f]  Cerebral fossa.j
+  [     0f]  Cerebral hemisphere.j
+  [     0f]  Cerebral peduncle.j
+  [     0f]  Cerebral surface of greater wing.j
+  [     0f]  Cerebrum.j
+  [     0f]  Chiasmatic sulcus.j
+  [   247f]  Cingulate gyrus (Posteroventral part*).l
+  [   247f]  Cingulate gyrus (Posteroventral part*).r
+  [   687f]  Cingulate gyrus and sulcus (Middle anterior part).l
+  [   687f]  Cingulate gyrus and sulcus (Middle anterior part).r
+  [   545f]  Cingulate gyrus and sulcus (Middle posterior part).l
+  [   545f]  Cingulate gyrus and sulcus (Middle posterior part).r
+  [   401f]  Cingulate gyrus and sulcus (Posterior dorsal part).l
+  [   401f]  Cingulate gyrus and sulcus (Posterior dorsal part).r
+  [   491f]  Cingulate sulcus (Marginal part*).l
+  [   491f]  Cingulate sulcus (Marginal part*).r
+  [   720f]  Circular sulcus of insula.l
+  [   720f]  Circular sulcus of insula.r
+  [  1041f]  Collateral sulcus.l
+  [  1041f]  Collateral sulcus.r
+  [     0f]  Coronary sulcus.j
+  [  2020f]  Corpus callosum
+  [     0f]  Corpus striatum.j
+  [   869f]  Cuneus.l
+  [   869f]  Cuneus.r
+  [     0f]  Dorsal striatum.j
+  [    51f]  Eminentia fossae triangularis.l
+  [    51f]  Eminentia fossae triangularis.r
+  [     0f]  External occipital protuberance.j
+  [     0f]  External surface of frontal bone.j
+  [     0f]  External surface of parietal bone.j
+  [   856f]  Falx cerebri
+  [   812f]  Folium of vermis
+  [     0f]  Foramen caecum of frontal bone.j
+  [  1090f]  Fornix.l
+  [  1090f]  Fornix.r
+  [  5787f]  Fourth ventricle
+  [    15f]  Frontal
+  [     0f]  Frontal angle of parietal bone.j
+  [  7754f]  Frontal bone
+  [     0f]  Frontal border of parietal bone.j
+  [     0f]  Frontal crest.j
+  [     0f]  Frontal eminence.j
+  [     0f]  Frontal lobe.j
+  [     0f]  Frontal margin of greater wing.j
+  [     0f]  Frontal part of orbital margin.j
+  [   116f]  Frontal region.l
+  [   116f]  Frontal region.r
+  [  5874f]  Frontalis muscle.l
+  [    57f]  Frontalis muscle.ol
+  [    57f]  Frontalis muscle.or
+  [  5874f]  Frontalis muscle.r
+  [  5276f]  Globus pallidus.l
+  [  5276f]  Globus pallidus.r
+  [     0f]  Grey matter of medulla oblongata.j
+  [     0f]  Grey matter of pontine tegmentum.j
+  [     0f]  Grey matter of spinal cord.j
+  [     0f]  Grey matter of tegmentum of midbrain.j
+  [     0f]  Grey matter.j
+  [     0f]  Groove for occipital sinus.j
+  [ 10213f]  Hippocampal commissure
+  [  1020f]  Hippocampus.l
+  [  1020f]  Hippocampus.r
+  [  4258f]  Hypothalamus
+  [   642f]  Inferior frontal sulcus.l
+  [   642f]  Inferior frontal sulcus.r
+  [     0f]  Inferior interventricular sulcus.j
+  [  1177f]  Inferior lobe of left lung
+  [  1076f]  Inferior lobe of right lung
+  [     0f]  Inferior medulla oblongata.j
+  [   813f]  Inferior occipital gyrus and sulcus*.l
+  [   813f]  Inferior occipital gyrus and sulcus*.r
+  [  1560f]  Inferior papillary muscle of left ventricle
+  [  1090f]  Inferior papillary muscle of right ventricle
+  [  1392f]  Inferior temporal gyrus.l
+  [  1392f]  Inferior temporal gyrus.r
+  [     0f]  Inferior temporal line.j
+  [   227f]  Inferior temporal sulcus.l
+  [   227f]  Inferior temporal sulcus.r
+  [     0f]  Infratemporal surface of greater wing.j
+  [   680f]  Insula (Subcentral gyrus and ant. and post. sulci*).l
+  [   680f]  Insula (Subcentral gyrus and ant. and post. sulci*).r
+  [     0f]  Insula.j
+  [     0f]  Internal occipital protuberance.j
+  [     0f]  Internal surface of parietal bone.j
+  [     0f]  Internal surface of squamous part of frontal bone.j
+  [     0f]  Intertubercular sulcus.i
+  [     0f]  Intertubercular sulcus.j
+  [     0f]  Intrajugular process of occipital bone.j
+  [   781f]  Intraparietal sulcus.l
+  [   781f]  Intraparietal sulcus.r
+  [     0f]  Jugular notch of occipital bone.j
+  [     0f]  Lateral funiculus of medulla oblongata.j
+  [   756f]  Lateral occipital gyrus (Middle occipital gyrus*).l
+  [   756f]  Lateral occipital gyrus (Middle occipital gyrus*).r
+  [   805f]  Lateral occipitotemporal gyrus.l
+  [   805f]  Lateral occipitotemporal gyrus.r
+  [     0f]  Lateral part of occipital bone.j
+  [    22f]  Lateral spinothalamic tract
+  [  1456f]  Lateral ventricle.l
+  [  1456f]  Lateral ventricle.r
+  [     0f]  Left lobe of liver.j
+  [  9188f]  Left lobe of thymus
+  [  2797f]  Left ventricle
+  [  1087f]  Lentiform nucleus.l
+  [  1087f]  Lentiform nucleus.r
+  [     0f]  Limbic lobe.j
+  [  1525f]  Lingual gyrus.l
+  [  1525f]  Lingual gyrus.r
+  [  1028f]  Lingula of cerebellum
+  [     0f]  Lobe of lung.j
+  [     0f]  Lobe of thyroid gland.j
+  [   338f]  Lunate sulcus.l
+  [   338f]  Lunate sulcus.r
+  [     0f]  Mastoid angle of parietal bone.j
+  [     0f]  Mastoid border of occipital bone.j
+  [   774f]  Medial occipitotemporal gyrus (Parahippocampal*).l
+  [   774f]  Medial occipitotemporal gyrus (Parahippocampal*).r
+  [  6078f]  Medulla oblongata.l
+  [  6078f]  Medulla oblongata.r
+  [    18f]  Mentolabial sulcus.l
+  [    18f]  Mentolabial sulcus.r
+  [     0f]  Midbrain.j
+  [  6092f]  Midbrain.l
+  [  6092f]  Midbrain.r
+  [  2232f]  Middle frontal gyrus.l
+  [  2232f]  Middle frontal gyrus.r
+  [   940f]  Middle lobe of right lung
+  [  1184f]  Middle temporal gyrus.l
+  [  1184f]  Middle temporal gyrus.r
+  [     0f]  Nasal margin of frontal bone.j
+  [     0f]  Nasal part of frontal bone.j
+  [     0f]  Nasal spine of frontal bone.j
+  [    15f]  Nasolabial sulcus.l
+  [    15f]  Nasolabial sulcus.r
+  [  1012f]  Nodule of vermis
+  [    15f]  Occipital
+  [     0f]  Occipital angle of parietal bone.j
+  [  7493f]  Occipital bone
+  [     0f]  Occipital border of parietal bone.j
+  [     0f]  Occipital condyle.j
+  [     0f]  Occipital lobe.j
+  [     0f]  Occipital margin of temporal bone.i
+  [     0f]  Occipital margin of temporal bone.j
+  [   192f]  Occipital nodes.l
+  [   192f]  Occipital nodes.r
+  [     0f]  Occipital plane.j
+  [   887f]  Occipital pole.l
+  [   887f]  Occipital pole.r
+  [    72f]  Occipital region.l
+  [    72f]  Occipital region.r
+  [  2602f]  Occipitalis muscle.l
+  [    20f]  Occipitalis muscle.ol
+  [    20f]  Occipitalis muscle.or
+  [  2602f]  Occipitalis muscle.r
+  [   439f]  Occipitotemporal sulcus (Lateral part*).l
+  [   439f]  Occipitotemporal sulcus (Lateral part*).r
+  [   487f]  Olfactory sulcus.l
+  [   487f]  Olfactory sulcus.r
+  [     0f]  Opening of frontal sinus.j
+  [   659f]  Opercular part of inferior frontal gyrus.l
+  [   659f]  Opercular part of inferior frontal gyrus.r
+  [   593f]  Orbital gyri (Frontomarginal gyrus and sulcus*).l
+  [   593f]  Orbital gyri (Frontomarginal gyrus and sulcus*).r
+  [  1363f]  Orbital gyri.l
+  [  1363f]  Orbital gyri.r
+  [   156f]  Orbital part of  inferior frontal gyrus.l
+  [   156f]  Orbital part of  inferior frontal gyrus.r
+  [     0f]  Orbital part of frontal bone.j
+  [     0f]  Orbital plate of frontal bone.j
+  [   173f]  Orbital sulci (Lateral Orbital sulcus*).l
+  [   173f]  Orbital sulci (Lateral Orbital sulcus*).r
+  [     0f]  Orbital surface of frontal bone.j
+  [   715f]  Paracentral gyrus and sulcus*.l
+  [   715f]  Paracentral gyrus and sulcus*.r
+  [   587f]  Paracentral sulcus.l
+  [   587f]  Paracentral sulcus.r
+  [     0f]  Parietal abdominal lymph nodes.j
+  [  6886f]  Parietal bone.l
+  [  6713f]  Parietal bone.r
+  [     0f]  Parietal eminence.j
+  [     0f]  Parietal foramen.j
+  [     0f]  Parietal lobe.j
+  [     0f]  Parietal margin of frontal bone.j
+  [     0f]  Parietal margin of greater wing.j
+  [     0f]  Parietal pelvic lymph nodes.j
+  [   105f]  Parietal region.l
+  [   105f]  Parietal region.r
+  [     0f]  Parietal thoracic lymph nodes.j
+  [  1514f]  Parieto-occipital sulcus.l
+  [  1514f]  Parieto-occipital sulcus.r
+  [     0f]  Petrous part of temporal bone.i
+  [     0f]  Petrous part of temporal bone.j
+  [ 10171f]  Pons.l
+  [ 10171f]  Pons.r
+  [  1114f]  Postcentral gyrus.l
+  [  1114f]  Postcentral gyrus.r
+  [  1104f]  Postcentral sulcus.l
+  [  1104f]  Postcentral sulcus.r
+  [     0f]  Posterior median sulcus of medulla oblongata.j
+  [  3618f]  Posterior quadrangular lobule.l
+  [  3618f]  Posterior quadrangular lobule.r
+  [    29f]  Posterior spinocerebellar tract
+  [     0f]  Posterolateral sulcus of medulla oblongata.j
+  [  1481f]  Precentral gyrus.l
+  [  1481f]  Precentral gyrus.r
+  [   506f]  Precentral sulcus (Superior part)*.l
+  [   506f]  Precentral sulcus (Superior part)*.r
+  [   700f]  Precentral sulcus (inferior part)*.l
+  [   700f]  Precentral sulcus (inferior part)*.r
+  [  1194f]  Precuneus.l
+  [  1194f]  Precuneus.r
+  [   586f]  Putamen.l
+  [   586f]  Putamen.r
+  [     0f]  Pyramid of medulla oblongata.j
+  [   512f]  Pyramid of medulla oblongata.l
+  [   512f]  Pyramid of medulla oblongata.r
+  [  1182f]  Pyramis of vermis
+  [  4592f]  Quadrangular membrane.l
+  [  4592f]  Quadrangular membrane.r
+  [     0f]  Quadrate lobe.j
+  [     0f]  Right lobe of liver.j
+  [  6452f]  Right lobe of thymus
+  [  2814f]  Right ventricle
+  [     0f]  Sagittal border of parietal bone.j
+  [   844f]  Septal papillary muscle of right ventricle
+  [     0f]  Septum of frontal sinuses.j
+  [   752f]  Sinus of frontal bone
+  [     0f]  Sphenoidal angle of parietal bone.j
+  [     0f]  Sphenoidal margin of frontal bone.j
+  [     0f]  Squamosal border of parietal bone.j
+  [     0f]  Squamous part of frontal bone.j
+  [     0f]  Squamous part of occipital bone.j
+  [     0f]  Squamous part of temporal bone.i
+  [     0f]  Squamous part of temporal bone.j
+  [   457f]  Straight gyrus (Gyrus rectus).l
+  [   457f]  Straight gyrus (Gyrus rectus).r
+  [   842f]  Stria medullaris thalami.l
+  [   842f]  Stria medullaris thalami.r
+  [     0f]  Styloid process of temporal bone.i
+  [     0f]  Styloid process of temporal bone.j
+  [     0f]  Suboccipital muscles.j
+  [   509f]  Subparietal sulcus.l
+  [   509f]  Subparietal sulcus.r
+  [   319f]  Sulcus interm_prim-Jensen.l
+  [   319f]  Sulcus interm_prim-Jensen.r
+  [     0f]  Sulcus of auditory tube.j
+  [     0f]  Sulcus sclerae.j
+  [   359f]  Superficial layer of temporal fascia.l
+  [   359f]  Superficial layer of temporal fascia.r
+  [  8474f]  Superior cerebellar peduncle.l
+  [  8474f]  Superior cerebellar peduncle.r
+  [  3684f]  Superior frontal gyrus.l
+  [  3684f]  Superior frontal gyrus.r
+  [  1189f]  Superior frontal sulcus.l
+  [  1189f]  Superior frontal sulcus.r
+  [  1190f]  Superior lobe of left lung
+  [   982f]  Superior lobe of right lung
+  [     0f]  Superior medulla oblongata.j
+  [   610f]  Superior occipital gyri.l
+  [   610f]  Superior occipital gyri.r
+  [  1159f]  Superior parietal lobule.l
+  [  1159f]  Superior parietal lobule.r
+  [   978f]  Superior temporal gyrus (Lateral part).l
+  [   978f]  Superior temporal gyrus (Lateral part).r
+  [     0f]  Superior temporal line.j
+  [  2216f]  Superior temporal sulcus.l
+  [  2216f]  Superior temporal sulcus.r
+  [  1389f]  Supramarginal gyrus.l
+  [  1389f]  Supramarginal gyrus.r
+  [     0f]  Talar sulcus.i
+  [     0f]  Talar sulcus.j
+  [     0f]  Tectum of midbrain.j
+  [     0f]  Tegmentum of midbrain.j
+  [     0f]  Tegmentum of pons.j
+  [ 14094f]  Temporal bone.l
+  [ 14094f]  Temporal bone.r
+  [     0f]  Temporal line.j
+  [     0f]  Temporal lobe.j
+  [   498f]  Temporal plane.l
+  [   498f]  Temporal plane.r
+  [   488f]  Temporal pole.l
+  [   488f]  Temporal pole.r
+  [    91f]  Temporal region.l
+  [    91f]  Temporal region.r
+  [     0f]  Temporal surface of frontal bone.j
+  [     0f]  Temporal surface of greater wing.j
+  [   117f]  Temporalis muscle.el
+  [   117f]  Temporalis muscle.er
+  [ 10260f]  Temporalis muscle.l
+  [    93f]  Temporalis muscle.o1l
+  [    93f]  Temporalis muscle.o1r
+  [   230f]  Temporalis muscle.o2l
+  [   230f]  Temporalis muscle.o2r
+  [    81f]  Temporalis muscle.o3l
+  [    81f]  Temporalis muscle.o3r
+  [   412f]  Temporalis muscle.o4l
+  [   412f]  Temporalis muscle.o4r
+  [ 10260f]  Temporalis muscle.r
+  [ 11972f]  Temporoparietalis muscle.l
+  [ 11972f]  Temporoparietalis muscle.r
+  [   758f]  Thalamus.l
+  [   758f]  Thalamus.r
+  [  4119f]  Third ventricle
+  [  3638f]  Tonsil of cerebellum.l
+  [  3638f]  Tonsil of cerebellum.r
+  [   213f]  Transverse frontopolar gyrus and sulcus*.l
+  [   213f]  Transverse frontopolar gyrus and sulcus*.r
+  [   618f]  Transverse occipital sulcus.l
+  [   618f]  Transverse occipital sulcus.r
+  [   203f]  Transverse temporal gyri.l
+  [   203f]  Transverse temporal gyri.r
+  [    58f]  Triangular fossa.l
+  [    58f]  Triangular fossa.r
+  [     0f]  Triangular fovea.i
+  [     0f]  Triangular fovea.j
+  [   450f]  Triangular part of inferior frontal gyrus.l
+  [   450f]  Triangular part of inferior frontal gyrus.r
+  [  1178f]  Tuber of vermis
+  [     0f]  Tympanic part of temporal bone.i
+  [     0f]  Tympanic part of temporal bone.j
+  [  2176f]  Uvula of vermis
+  [     0f]  Walls of lateral ventricle.j
+  [     0f]  White matter of diencephalon.j
+  [    39f]  White matter of spinal cord
+  [     0f]  White matter of spinal cord.j
+  [ 67644f]  White matter of telencephalon.l
+  [ 67644f]  White matter of telencephalon.r
+  [     0f]  White matter.j
+  [     0f]  Zygomatic process of frontal bone.j

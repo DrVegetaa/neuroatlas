@@ -1,0 +1,26 @@
+# Normalize line endings: LF in repo, platform-native on checkout
+* text=auto
+
+# Force LF for all source files regardless of OS
+*.ts   text eol=lf
+*.tsx  text eol=lf
+*.js   text eol=lf
+*.jsx  text eol=lf
+*.json text eol=lf
+*.css  text eol=lf
+*.html text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.py   text eol=lf
+
+# Treat binary files as binary (no line-ending conversion)
+*.glb  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.zip  binary
+*.7z   binary
+*.blend binary

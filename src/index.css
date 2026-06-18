@@ -1,0 +1,63 @@
+/* Global reset so the 3D canvas fills the whole window with no scrollbars. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* A soft gradient backdrop behind the brain, bottoming out at the dark
+   espresso base color (#0e0c0b). */
+body {
+  background-color: #0e0c0b;
+  background: radial-gradient(circle at 50% 35%, #2a2622 0%, #0e0c0b 100%);
+}
+
+/* ── Cognitive-game animations ──────────────────────────────────────────────
+   A @keyframes rule is a named animation timeline: it lists what a property
+   looks like at points (0% / 50% / 100%) through the animation. A component
+   "plays" one by referencing its name in an `animation:` style.            */
+
+/* Amber halo that swells and fades — used while a tile is "lit". box-shadow is
+   the soft glow; the second shadow adds a wider, fainter aura.             */
+@keyframes tileGlow {
+  0%   { box-shadow: 0 0 6px #CE9A3F; }
+  50%  { box-shadow: 0 0 18px #CE9A3F, 0 0 30px rgba(206, 154, 63, 0.4); }
+  100% { box-shadow: 0 0 6px #CE9A3F; }
+}
+
+/* A quick "pop" — scale grows the element to 106% then back. Used as the
+   satisfying bounce on a correct tap.                                       */
+@keyframes tilePulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+/* A left-right wobble — translateX nudges the element sideways. Used as the
+   "wrong answer" shake.                                                     */
+@keyframes shake {
+  0%, 100%  { transform: translateX(0); }
+  20%, 60%  { transform: translateX(-6px); }
+  40%, 80%  { transform: translateX(6px); }
+}
+
+/* A slow breathing pulse for "Wait..." states (opacity in and out).        */
+@keyframes softPulse {
+  0%, 100% { opacity: 0.55; }
+  50%      { opacity: 1; }
+}
+
+/* The loading-screen progress bar's gentle breathing pulse while the brain
+   model downloads. Stops (animation removed) once loading finishes.         */
+@keyframes barPulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.65; }
+}
